@@ -1,5 +1,5 @@
 window.SITE_DATA = {
- "generated": "2026-11-27",
+ "generated": "2026-12-01",
  "bills": [
   {
    "bill": "C-22",
@@ -7,8 +7,8 @@ window.SITE_DATA = {
    "register": "alarm",
    "descriptor": "A faster police route to your identity online",
    "topic_ref": "lawful access / subscriber information",
-   "status": "senate-report",
-   "status_label": "At report stage in the Senate",
+   "status": "senate-3rd",
+   "status_label": "At third reading in the Senate",
    "lead": "This bill gives police a new, faster way to make phone and internet companies reveal who is behind an IP address, phone number, or account.",
    "points": [
     {
@@ -99,8 +99,8 @@ window.SITE_DATA = {
    "register": "alarm",
    "descriptor": "A budget bill that lets Cabinet cancel Nunavut mining rights and authorize orders to private persons",
    "topic_ref": "Nunavut mineral-rights cancellation and compelled defence stockpiling",
-   "status": "house-3rd",
-   "status_label": "At third reading in the House of Commons",
+   "status": "senate-2nd",
+   "status_label": "At second reading in the Senate",
    "lead": "C-31 is a budget bill, but two of its divisions let the government cancel mining rights or order private action on its own judgment, and set the remedy itself.",
    "points": [
     {
