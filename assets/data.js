@@ -1,5 +1,5 @@
 window.SITE_DATA = {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "bills": [
   {
    "bill": "C-22",
@@ -144,8 +144,8 @@ window.SITE_DATA = {
    "register": "alarm",
    "descriptor": "Transport security clearances cancelled with no reason required",
    "topic_ref": "transportation security clearances and trade-data sharing",
-   "status": "house-report",
-   "status_label": "At report stage in the House of Commons",
+   "status": "house-3rd",
+   "status_label": "At third reading in the House of Commons",
    "lead": "Inside a bill about pipelines, ports and permits, C-39 lets the Minister of Transport cancel any person's transportation security clearance, and with it their job, without anything in the Act requiring that they be told why or be able to challenge the decision.",
    "points": [
     {
