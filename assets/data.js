@@ -1,5 +1,5 @@
 window.SITE_DATA = {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "bills": [
   {
    "bill": "C-22",
@@ -99,8 +99,8 @@ window.SITE_DATA = {
    "register": "alarm",
    "descriptor": "A budget bill that lets Cabinet cancel Nunavut mining rights and authorize orders to private persons",
    "topic_ref": "Nunavut mineral-rights cancellation and compelled defence stockpiling",
-   "status": "senate-2nd",
-   "status_label": "At second reading in the Senate",
+   "status": "senate-committee",
+   "status_label": "At consideration in committee in the Senate",
    "lead": "C-31 is a budget bill, but two of its divisions let the government cancel mining rights or order private action on its own judgment, and set the remedy itself.",
    "points": [
     {
@@ -197,8 +197,8 @@ window.SITE_DATA = {
    "register": "alarm",
    "descriptor": "A minister can be authorized to order any person to act, with the limits set by regulation",
    "topic_ref": "compelled stockpiling orders and defence procurement powers",
-   "status": "house-committee",
-   "status_label": "At consideration in committee in the House of Commons",
+   "status": "house-report",
+   "status_label": "At report stage in the House of Commons",
    "lead": "Inside a bill about defence procurement and investment, C-40 turns a 1951 law that let the government ask industry for reports and hire it to act into one under which a minister can be authorized, by regulation, to order any person to act.",
    "points": [
     {
