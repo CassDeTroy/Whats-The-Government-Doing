@@ -1,5 +1,5 @@
 window.SITE_DATA = {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "bills": [
   {
    "bill": "C-22",
@@ -144,8 +144,8 @@ window.SITE_DATA = {
    "register": "alarm",
    "descriptor": "Transport security clearances cancelled with no reason required",
    "topic_ref": "transportation security clearances and trade-data sharing",
-   "status": "house-3rd",
-   "status_label": "At third reading in the House of Commons",
+   "status": "senate-2nd",
+   "status_label": "At second reading in the Senate",
    "lead": "Inside a bill about pipelines, ports and permits, C-39 lets the Minister of Transport cancel any person's transportation security clearance, and with it their job, without anything in the Act requiring that they be told why or be able to challenge the decision.",
    "points": [
     {
@@ -839,8 +839,8 @@ window.SITE_DATA = {
    "register": "concern",
    "descriptor": "Criminal age-and-consent checks for commercial porn, plus a takedown duty with no process",
    "topic_ref": "age-and-consent verification and takedown duties for pornographic material",
-   "status": "senate-2nd",
-   "status_label": "At second reading in the Senate",
+   "status": "senate-committee",
+   "status_label": "At consideration in committee in the Senate",
    "lead": "S-252 makes commercial porn producers and platforms criminally responsible for confirming age and consent, and every website answerable to takedown requests.",
    "points": [
     {
